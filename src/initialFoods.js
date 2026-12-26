@@ -1,0 +1,27 @@
+export const INITIAL_PRODUCTS = [
+{ id: '1', name: 'Пире', calories: 153, protein: 30, fat: 3.5, carbs: 0 },
+{ id: '1', name: 'Макарошка', calories: 153, protein: 30, fat: 3.5, carbs: 0 },
+  { id: '1', name: 'Куриное филе', calories: 153, protein: 30, fat: 3.5, carbs: 0 },
+  { id: '1', name: 'Куриное окорочка', calories: 153, protein: 30, fat: 3.5, carbs: 0 },
+  { id: '1', name: 'Куриное бедро', calories: 153, protein: 30, fat: 3.5, carbs: 0 },
+ { id: '2', name: 'Ведро куриное', calories: 1190, protein: 49.2, fat: 19.1, carbs: 219.3 },
+  { id: '3', name: 'Соевый соус', calories: 102, protein: 3.2, fat: 3.0, carbs: 14.2 },
+  { id: '4', name: 'Яблоко почти свежое', calories: 52, protein: 0.4, fat: 0.4, carbs: 11.8 },
+  { id: '5', name: 'Творог 5%', calories: 121, protein: 17.2, fat: 5.0, carbs: 1.8 },
+  { id: '5', name: 'ПЕЛЬМЕНИ', calories: 121, protein: 17.2, fat: 5.0, carbs: 1.8 },
+{ id: '17', name: 'Игорь Орех', calories: 579, protein: 21.2, fat: 49.9, carbs: 21.6 },
+  { id: '6', name: 'Яйцо куриное вареное ', calories: 155, protein: 13, fat: 11, carbs: 1.1 },
+  { id: '6', name: 'Яйцо куриное не вареное ', calories: 155, protein: 13, fat: 11, carbs: 1.1 },
+  { id: '6', name: 'Яйцо не куриное не вареное ', calories: 155, protein: 13, fat: 11, carbs: 1.1 },
+  { id: '7', name: 'Салат Цезарь с курицей', calories: 178, protein: 8.5, fat: 12.2, carbs: 9.0 },
+  { id: '8', name: 'Борщ с курицой', calories: 58, protein: 4.0, fat: 3.2, carbs: 4.8 },
+  { id: '9', name: 'Банан без курицы', calories: 89, protein: 1.5, fat: 0.2, carbs: 21.8 },
+ { id: '10', name: 'Шоколад', calories: 550, protein: 6.9, fat: 34.0, carbs: 54.0 },
+  { id: '11', name: 'Рис', calories: 130, protein: 2.7, fat: 0.3, carbs: 28.2 },
+  { id: '12', name: 'Кефир', calories: 53, protein: 2.9, fat: 2.5, carbs: 4.0 },
+  { id: '13', name: 'Лосось', calories: 206, protein: 22, fat: 13, carbs: 0 },
+  { id: '14', name: 'Огурец', calories: 15, protein: 0.8, fat: 0.1, carbs: 3.0 },
+  { id: '15', name: 'Томат', calories: 20, protein: 1.1, fat: 0.2, carbs: 3.7 },
+  { id: '16', name: 'Сыр Российский', calories: 363, protein: 23.4, fat: 29.5, carbs: 0 }
+  
+];
